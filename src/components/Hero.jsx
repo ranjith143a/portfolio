@@ -1,6 +1,6 @@
 import { Link } from "react-scroll";
 import { ArrowRight, Github, Linkedin, Mail } from "lucide-react";
-import photo from "../assets/photome.jpg";
+import photo from "../assets/photo.png";
 
 export default function Hero() {
   return (
@@ -58,32 +58,35 @@ export default function Hero() {
         <div className="relative lg:h-[600px] flex items-center justify-center">
           <div className="relative w-72 h-72 md:w-96 md:h-96">
             <div className="absolute inset-0 bg-gradient-to-tr from-primary to-accent rounded-full opacity-20 blur-3xl animate-pulse" />
-           <div className="relative -translate-y-[100px] transition-transform duration-500 ease-in-out hover:-translate-y-[120px]">
 
+<div className="relative w-full h-full rounded-full overflow-hidden border-4 border-white/10 shadow-2xl bg-card">
 
   {/* Glow background */}
   <div className="absolute inset-0 bg-gradient-to-tr from-blue-500 to-cyan-400 rounded-full opacity-30 blur-3xl animate-pulse" />
 
   {/* Image container */}
-  <div className="
-    relative 
-    w-full 
-    h-full 
-    rounded-full 
-    overflow-hidden 
-    border-4 
-    border-blue-500 
-    shadow-[0_0_40px_rgba(59,130,246,0.6)]
-    bg-card
-    transition-all
-    duration-500
-    ease-in-out
-    group-hover:shadow-[0_0_60px_rgba(59,130,246,0.9)]
-  ">
+  <div
+    className="
+      relative
+      w-full
+      h-full
+      pt-10
+      rounded-full
+      overflow-hidden
+      border-4
+      border-blue-500
+      shadow-[0_0_40px_rgba(59,130,246,0.6)]
+      bg-card
+      transition-all
+      duration-500
+      ease-in-out
+      group-hover:shadow-[0_0_60px_rgba(59,130,246,0.9)]
+    "
+  >
     <img
       src={photo}
       alt="Ranjith"
-      className="w-full h-full object-contain"
+      className="w-full h-full object-contain scale-130"
     />
   </div>
 
