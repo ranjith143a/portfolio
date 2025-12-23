@@ -2,7 +2,7 @@
 import React from "react";
 import Hero from "./components/Hero.jsx";
 import Navbar from "./components/Navbar";
-import Contact from "./components/contact";
+import Contact from "./components/Contact";
 import Skills from "./components/Skills";
 import Project from "./components/Project";
 
